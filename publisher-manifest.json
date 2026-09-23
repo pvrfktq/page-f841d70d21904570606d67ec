@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fa8fdde307ac17d9b865fc46",
+  "owner": "pvrfktq",
+  "repo": "page-f841d70d21904570606d67ec",
+  "title": "山药网",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f841d70d21904570606d67ec",
+      "a": "山药网",
+      "b": "机场官网线路发布页",
+      "entity": "山药网",
+      "brand": "山药网",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c466623dbb708a4304f2b602a15c1eb1b70e16dd3e1d7bd59a750d3bbaea74b1",
+      "content": {
+        "primary_entity": "山药网",
+        "keyword1": "山药网",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择客户端，按平台文档导入订阅链接。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先选套餐，再按设备装好客户端，导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "现在开始配置",
+          "AI_DESCRIPTION": "，山药网提供基础版、旗舰版和团队版三档套餐，月付价格从 ¥15 到 ¥85，年付有对应优惠。基础版适合个人轻度使用，每月 100GB 流量并支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，含 IPLC 专线和流媒体解锁，是多数用户的选择；团队版每月 1000GB 流量、支持 20 台设备，并配有专属客户经理。客户端按设备系统选择合适的软件，导入订阅链接后即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备，月付 ¥15，年付 ¥150。适合个人日常浏览和轻度视频使用，选择普通线路节点池即可。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备，流量提升到每月 300GB，月付 ¥35。适合一人多设备或两人小家庭使用，全节点流媒体解锁较省心。",
+          "AI_FAQ_ANSWER_3": "可以。套餐按月或按年付，按年付通常对应更低的月均价格，例如基础版按年 ¥150。在套餐对比中确认周期后再购买即可。",
+          "AI_FAQ_ANSWER_4": "按设备系统选择客户端：Windows 和 macOS 使用桌面客户端，iOS 使用 Shadowrocket 或 Stash，Android 使用 Clash for Android 或 sing-box。安装后导入订阅链接即可。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供 VIP 高带宽节点和企业定制路由。适合小团队协作，也方便统一管理多个设备。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些用户？",
+          "AI_FAQ_QUESTION_2": "旗舰版能支持多少台设备？",
+          "AI_FAQ_QUESTION_3": "套餐可以按月付费吗？",
+          "AI_FAQ_QUESTION_4": "不同系统怎么选客户端？",
+          "AI_FAQ_QUESTION_5": "团队版适合多设备协作吗？",
+          "AI_FAQ_TITLE": "套餐与设备常见问答",
+          "AI_FEATURES_INTRO": "从套餐、设备到订阅周期，按实际需求选择。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、电脑和平板可同时在线，按套餐上限接入。多设备场景建议选旗舰版或团队版。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更划算。基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，按使用周期决定。",
+          "AI_FEATURE_TITLE_1": "套餐档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "三步完成山药网订阅配置，先从套餐和适配要求入手。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "山药网提供多档海外加速套餐，覆盖基础版到团队版，按流量和设备数量区分，适合个人和团队选择。客户端按设备安装，导入订阅链接后即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，按设备灵活选择",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，5 台设备",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_PLANS_INTRO": "月付从 ¥15 到 ¥85，年付分别 ¥150、¥350、¥850。按流量和设备数选择合适档位。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "浏览基础版、旗舰版和团队版，比较月付与年付价格，确认流量和设备数量是否够用。",
+          "AI_STEP_TEXT_2": "查看客户端适配要求，确认手机、电脑或平板系统是否有对应软件，再决定套餐档位。",
+          "AI_STEP_TEXT_3": "购买后获取订阅链接，按所选客户端文档导入配置，即可完成连接。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "山药网海外加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "boyanzhushou.com",
+    "host": "boyanzhushou.com"
+  },
+  "file_hashes": {
+    "index.html": "68c5eb79fa9aa7426b9d5f6bdbccd94c5afb9f1838fd929a35028638dbaaa1af",
+    "sitemap.xml": "626690162289bf781c27daaa2aec25300bea454f68b30aa3d197a1809450fac1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3e473d1adafcde0fba4a57de864fcc3debb1278c5930241261fad95ecba15431",
+    "robots.txt": "d6b01ccb87319917d5448ca52ada987785201e4088db538b8b147af750b9ef88",
+    "8f5affb146213e602f027a097e67f54c.txt": "2e3f15020d89d768bfb791e49faa8ac3aa77d7bf8b1cb5dd5b88486fd8b6e055"
+  },
+  "revision": "3a89b54e6a50106483b5df2f0e2db05a7f5b7ed198edff4c4f1c6adfaba88d15"
+}
